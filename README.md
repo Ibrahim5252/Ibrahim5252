@@ -36,4 +36,4 @@ I'm a **Data Analyst** based in Udaipur, India, well versed in **SQL, Python, Ta
 
 - **LinkedIn:** [@IbrahimKhand](https://www.linkedin.com/in/ibrahim-khand-286a7733b/)
 - **Tableau Public:** [Ibrahim Khand](https://public.tableau.com/app/profile/ibrahim.khand/viz/PROJECT_TAB/Dashboard1)
-- **Email:** khandibrahim8@gmail.com
+
