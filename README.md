@@ -24,4 +24,9 @@
 </picture>
 
 <a href="https://www.linkedin.com/in/ibrahim-khand-286a7733b/">linkedin</a> · <a href="https://ibrahim5252.github.io/IbrahimTheAnalyst/">Portfolio</a>
-
+<ul class="icons alt">
+  <!-- <li><a href="#" class="icon brands alt fa-twitter"><span class="label">Twitter</span></a></li> -->
+  <!-- <li><a href="#" class="icon brands alt fa-facebook-f"><span class="label">Facebook</span></a></li> -->
+  <li><a href="https://www.linkedin.com/in/ibrahim-khand-286a7733b/" class="icon brands alt fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
+  <li><a href="https://github.com/Ibrahim5252" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
+</ul>
