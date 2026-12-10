@@ -23,5 +23,5 @@
   <img src="https://www.gitskins.com/api/section/pet-log?username=ibrahim5252&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
 </picture>
 
-<a href="https://github.com/ibrahim5252">GitHub</a> · <a href="https://ibrahim5252.github.io/IbrahimTheAnalyst/">Portfolio</a>
+<a href="https://www.linkedin.com/in/ibrahim-khand-286a7733b/">linkedin</a> · <a href="https://ibrahim5252.github.io/IbrahimTheAnalyst/">Portfolio</a>
 
