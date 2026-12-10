@@ -23,6 +23,5 @@
   <img src="https://www.gitskins.com/api/section/pet-log?username=ibrahim5252&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
 </picture>
 
-<a href="https://github.com/ibrahim5252">GitHub</a> · <a href="https://ibrahim5252.github.io/IbrahimTheAnalyst/">Website</a>
+<a href="https://github.com/ibrahim5252">GitHub</a> · <a href="https://ibrahim5252.github.io/IbrahimTheAnalyst/">Portfolio</a>
 
-<sub>Code Pet · fed by my real contributions · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=ibrahim5252">GitSkins</a></sub>
